@@ -30,6 +30,7 @@ jobs:
           python3 -I build.py \
             --pubs https://bom.ajou.ac.kr/publications.json \
             --coauthors coauthors.json \
+            --overrides overrides.json \
             --media-origin https://bom.ajou.ac.kr \
             --media-dir _site/images/pubs \
             --out _site/index.html

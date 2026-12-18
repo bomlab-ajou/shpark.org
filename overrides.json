@@ -1,0 +1,5 @@
+{
+ "_comment": "Changes that apply to this site only, keyed by publication id. venueLabel replaces the venue name shown here; note is a short line of HTML shown under the venue. The shared publication data on the BOM Lab site is not changed.",
+ "ape-2026": {"venueLabel": "Under Review"},
+ "dexterous-point-policy-2026": {"venueLabel": "Preprint", "note": "Precursor to <a href=\"https://beomjun02.github.io/conact/\">ConAct</a>."}
+}

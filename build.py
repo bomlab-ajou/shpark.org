@@ -55,8 +55,13 @@ e = html.escape
 
 
 def venue_line(p):
-    """'ICLR, 2027' style: the short name and year inside the venue's parentheses."""
-    if p["type"] == "preprint":
+    """'ICLR, 2027' style: the short name and year inside the venue's parentheses.
+
+    `venueLabel` (from overrides.json) replaces the short name on this site only.
+    """
+    if p.get("venueLabel"):
+        short, year = p["venueLabel"], p["year"]
+    elif p["type"] == "preprint":
         short, year = "arXiv", p["year"]
     elif p["type"] == "workshop":
         short, year = p["venue"], None
@@ -110,9 +115,11 @@ def entry_block(p, coauthors, base, recent):
     ls = links(p)
     title_url = ls[0][1] if ls else "#"
     link_html = " / ".join(f'<a href="{u}">{e(n)}</a>' for n, u in ls)
+    # `note` (from overrides.json) is a short line of HTML shown under the venue.
+    note = f'\n    <div class="note">{p["note"]}</div>' if p.get("note") else ""
     body = f"""<a class="title" href="{title_url}">{e(p['title'])}</a>
     <div class="authors">{authors(p, coauthors)}</div>
-    <div class="venue">{venue_line(p)}</div>
+    <div class="venue">{venue_line(p)}</div>{note}
     <div class="links">{link_html}</div>"""
     if recent:
         return f"""<div class="paper">
@@ -144,6 +151,7 @@ h2 { font-size: 21px; font-weight: 400; margin: 44px 0 6px; }
 .title { font-weight: 700; font-size: 15.5px; }
 .authors, .venue, .links { margin-top: 3px; }
 .award { color: #b3261e; font-weight: 600; margin-left: 4px; }
+.note { margin-top: 3px; }
 ul.others { list-style: none; padding: 0; margin: 6px 0 0; }
 ul.others li { padding: 10px 0; }
 ul.others .venue, ul.others .links { display: inline; }
