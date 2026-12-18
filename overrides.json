@@ -1,10 +1,16 @@
 {
- "_comment": "Changes that apply to this site only, keyed by publication id. venueLabel replaces the venue name shown here; note is a short piece of HTML shown after the venue and year in parentheses. The shared publication data on the BOM Lab site is not changed.",
+ "_comment": "Changes that apply to this site only, keyed by publication id. venueLabel replaces the venue name shown here; note is a short piece of HTML shown after the venue and year in parentheses. awardNote follows the award in parentheses. The shared publication data on the BOM Lab site is not changed.",
  "ape-2026": {
   "venueLabel": "Under Review"
  },
  "dexterous-point-policy-2026": {
   "venueLabel": "Preprint",
   "note": "Precursor to <a href=\"https://beomjun02.github.io/conact/\">ConAct</a>"
+ },
+ "_sources": {
+  "trackime-2024": "NeurIPS 2024 main track: 326 spotlights among 4,035 accepted papers listed in neurips.cc/static/virtual/data/neurips-2024-orals-posters.json (the NeurIPS 2024 fact sheet gives 4,037 accepted)."
+ },
+ "trackime-2024": {
+  "awardNote": "8.1% of accepted papers"
  }
 }

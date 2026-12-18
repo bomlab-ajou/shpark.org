@@ -62,6 +62,7 @@ def venue_line(p):
 
     `venueLabel` (from overrides.json) replaces the short name on this site only;
     `note` (also from overrides.json, HTML) is added after it in parentheses.
+    `awardNote` (overrides.json) follows the award in parentheses.
     """
     if p.get("venueLabel"):
         short, year = p["venueLabel"], p["year"]
@@ -77,6 +78,8 @@ def venue_line(p):
         s += f" ({p['note']})"
     if p.get("award"):
         s += f' <span class="award">{e(p["award"])}</span>'
+        if p.get("awardNote"):
+            s += f' ({e(p["awardNote"])})'
     return s
 
 
