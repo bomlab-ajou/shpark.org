@@ -27,12 +27,14 @@ DEPT = "https://sw.ajou.ac.kr/sw/faculty/professor02.do"
 SHIN = "https://alinlab.kaist.ac.kr/shin.html"
 CHOI = "https://adr.snu.ac.kr/faculty"
 
+# Shown in small type under the links, not as part of the introduction.
+LAB_NOTE = (f'This is my personal page. For more about the lab, including openings for prospective students, '
+            f'please visit the <a href="{BOM}">BOM Lab website</a>.')
+
 BIO = [
     f'I am an Assistant Professor in the <a href="{DEPT}">Department of Software</a> at Ajou University, '
     f'where I lead the <a href="{BOM}">Body, Object, and Motion (BOM) Lab</a>. '
     f'I am also a member of the <a href="{AAIG}">Ajou AI Group (AAIG)</a>.',
-    f'This is my personal page. For more about the lab, including openings for prospective students, '
-    f'please visit the <a href="{BOM}">BOM Lab website</a>.',
     "My research focuses on efficient algorithms for robot learning and computer vision in high-dimensional "
     "settings. Specifically, I work on learning control policies for dexterous, high-degree-of-freedom robotic "
     "hands, reconstructing dynamic scenes in 3D and 4D, and estimating motion from video. The common thread is "
@@ -139,12 +141,14 @@ body { margin: 0; background: #fff; color: #1d1d1d;
   font: 15px/1.6 "Helvetica Neue", Helvetica, Arial, sans-serif; }
 a { color: #1a64b8; text-decoration: none; }
 a:hover { text-decoration: underline; }
-.page { max-width: 860px; margin: 0 auto; padding: 48px 20px 56px; }
-.intro { display: grid; grid-template-columns: 1fr 180px; gap: 40px; align-items: center; }
+.page { max-width: 940px; margin: 0 auto; padding: 48px 20px 56px; }
+.intro { display: grid; grid-template-columns: 1fr 216px; gap: 44px; align-items: center; }
 .intro h1 { font-size: 30px; font-weight: 400; text-align: center; margin: 0 0 18px; }
 .intro p { margin: 0 0 12px; }
 .contact { text-align: center; margin-top: 18px; }
-.portrait img { width: 180px; height: 240px; object-fit: cover; border-radius: 4px;
+.contact a { white-space: nowrap; }
+.intro .lab-note { text-align: center; margin: 6px 0 0; font-size: 13.5px; color: #666; }
+.portrait img { width: 216px; height: 288px; object-fit: cover; border-radius: 4px;
   border: 1px solid #e6e6e6; display: block; }
 h2 { font-size: 21px; font-weight: 400; margin: 44px 0 6px; }
 .lead { margin: 0 0 8px; color: #555; }
@@ -163,7 +167,7 @@ footer a { color: #888; }
   .page { padding: 28px 16px 40px; }
   .intro { grid-template-columns: 1fr; gap: 20px; }
   .portrait { order: -1; justify-self: center; }
-  .portrait img { width: 135px; height: 180px; }
+  .portrait img { width: 150px; height: 200px; }
   .paper { grid-template-columns: 1fr; gap: 12px; }
 }
 """
@@ -194,6 +198,7 @@ def build(pubs, coauthors, base, photo):
     <h1>Seong Hyeon Park</h1>
     {paras}
     <p class="contact"><a href="mailto:{EMAIL}">Email</a> &nbsp;/&nbsp; <a href="{SCHOLAR}">Google Scholar</a> &nbsp;/&nbsp; <a href="{BOM}">BOM Lab</a> &nbsp;/&nbsp; <a href="{AAIG}">Ajou AI Group</a></p>
+    <p class="lab-note">{LAB_NOTE}</p>
   </div>
   <div class="portrait"><img src="{photo}" alt="Seong Hyeon Park"></div>
 </section>
