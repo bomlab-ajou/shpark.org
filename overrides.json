@@ -8,9 +8,13 @@
   "note": "Precursor to <a href=\"https://beomjun02.github.io/conact/\">ConAct</a>"
  },
  "_sources": {
-  "trackime-2024": "NeurIPS 2024 main track: 326 spotlights among 4,035 accepted papers listed in neurips.cc/static/virtual/data/neurips-2024-orals-posters.json (the NeurIPS 2024 fact sheet gives 4,037 accepted)."
+  "trackime-2024": "NeurIPS 2024 main track: 326 spotlights among 4,035 accepted papers listed in neurips.cc/static/virtual/data/neurips-2024-orals-posters.json (the NeurIPS 2024 fact sheet gives 4,037 accepted).",
+  "seq2seq-2018": "Jun Won Choi's publication list (adr.snu.ac.kr/publications): 'among 5% selected as single track oral presentation'."
  },
  "trackime-2024": {
   "awardNote": "8.1% of accepted papers"
+ },
+ "seq2seq-2018": {
+  "awardNote": "top 5%, single track"
  }
 }
