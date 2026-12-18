@@ -22,6 +22,7 @@ ME = "Seong Hyeon Park"
 EMAIL = "seonghyp@ajou.ac.kr"
 SCHOLAR = "https://scholar.google.com/citations?user=ZRKX9B0AAAAJ"
 BOM = "https://bom.ajou.ac.kr/"
+AAIG = "https://ajouaigroup.github.io/"
 DEPT = "https://sw.ajou.ac.kr/sw/faculty/professor02.do"
 SHIN = "https://alinlab.kaist.ac.kr/shin.html"
 CHOI = "https://adr.snu.ac.kr/faculty"
@@ -183,7 +184,7 @@ def build(pubs, coauthors, base, photo):
   <div>
     <h1>Seong Hyeon Park</h1>
     {paras}
-    <p class="contact"><a href="mailto:{EMAIL}">Email</a> &nbsp;/&nbsp; <a href="{SCHOLAR}">Google Scholar</a> &nbsp;/&nbsp; <a href="{BOM}">BOM Lab</a></p>
+    <p class="contact"><a href="mailto:{EMAIL}">Email</a> &nbsp;/&nbsp; <a href="{SCHOLAR}">Google Scholar</a> &nbsp;/&nbsp; <a href="{BOM}">BOM Lab</a> &nbsp;/&nbsp; <a href="{AAIG}">Ajou AI Group</a></p>
   </div>
   <div class="portrait"><img src="{photo}" alt="Seong Hyeon Park"></div>
 </section>
