@@ -29,7 +29,8 @@ CHOI = "https://adr.snu.ac.kr/faculty"
 
 BIO = [
     f'I am an Assistant Professor in the <a href="{DEPT}">Department of Software</a> at Ajou University, '
-    f'where I lead the <a href="{BOM}">Body, Object, and Motion (BOM) Lab</a>.',
+    f'where I lead the <a href="{BOM}">Body, Object, and Motion (BOM) Lab</a>. '
+    f'I am also a member of the <a href="{AAIG}">Ajou AI Group (AAIG)</a>.',
     f'This is my personal page. For more about the lab, including openings for prospective students, '
     f'please visit the <a href="{BOM}">BOM Lab website</a>.',
     "My research focuses on efficient algorithms for robot learning and computer vision in high-dimensional "
